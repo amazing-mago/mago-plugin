@@ -1,0 +1,27 @@
+{
+  "name": "mago",
+  "version": "1.0.0",
+  "description": "Work with your Mago CRM from your AI assistant: follow up leads, get ready for gigs, and keep contacts, companies, calls and to-dos up to date.",
+  "author": {
+    "name": "Mago:Tech",
+    "url": "https://mago.co/about"
+  },
+  "homepage": "https://mago.co/about",
+  "repository": "https://github.com/mago-tech/mago-plugin",
+  "license": "MIT",
+  "keywords": [
+    "mago",
+    "crm",
+    "entertainers",
+    "performers",
+    "speakers",
+    "gigs",
+    "bookings",
+    "leads"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://mcp.mago.co",
+  "supportUrl": "mailto:support@mago.co",
+  "privacyPolicyUrl": "https://mago.co/home/privacy",
+  "termsOfServiceUrl": "https://mago.co/home/tos"
+}

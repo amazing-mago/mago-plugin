@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mago": {
+      "type": "http",
+      "url": "https://mcp.mago.co/mcp"
+    }
+  }
+}

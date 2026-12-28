@@ -1,0 +1,15 @@
+{
+  "name": "mago-plugins",
+  "owner": {
+    "name": "Mago:Tech",
+    "email": "support@mago.co"
+  },
+  "description": "Mago's plugin for AI assistants",
+  "plugins": [
+    {
+      "name": "mago",
+      "source": "./",
+      "description": "Work with your Mago CRM from your AI assistant: follow up leads, get ready for gigs, and keep contacts, companies, calls and to-dos up to date."
+    }
+  ]
+}

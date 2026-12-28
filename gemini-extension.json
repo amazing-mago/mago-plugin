@@ -1,0 +1,10 @@
+{
+  "name": "mago",
+  "version": "1.0.0",
+  "description": "Work with your Mago CRM from your AI assistant: follow up leads, get ready for gigs, and keep contacts, companies, calls and to-dos up to date.",
+  "mcpServers": {
+    "mago": {
+      "httpUrl": "https://mcp.mago.co/mcp"
+    }
+  }
+}
