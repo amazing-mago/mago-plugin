@@ -10,12 +10,13 @@ account at `https://mago.co/Api/` and nothing else.
 
 ## Finding things
 
-1. Call `connect` first, with the entry point `https://mago.co/Api/`. It returns a `session` to pass to
-   every other tool, and a map of what this account can do. If a session has expired, connect again.
+1. Call `open_session` first, with the entry point `https://mago.co/Api/`. It returns a `session` to pass to
+   every other tool, and a map of what this account can do. If a session has expired, open a new one.
 2. Use `search_collection` to look through a collection, with the filters the collection says it has.
    Don't guess a filter's name. Read every page you need before you give a total.
 3. Use `follow` for a link from a result, and `get_resource` for one record.
-4. If `sparql` is listed, use it for counts, sums and comparisons. If it refuses because its copy is out
+4. Look in the account's toolbox, which the map names, for a saved query that already answers the question.
+5. If `sparql` is listed, use it for counts, sums and comparisons. If it refuses because its copy is out
    of date, say so and use the collections instead. Never fill the gap with a guess.
 
 ## What the records mean
@@ -33,6 +34,7 @@ account at `https://mago.co/Api/` and nothing else.
 - Changing an event's status or sales stage may start automation the member has set up in Mago, such as
   emails to the client. Say so before you change one.
 - Delete only when the person asks for that record to be deleted. Name it, and say it is a delete.
+- Saving a query to the toolbox adds a record too, so ask before you save one.
 - Never create or read out an access token, even if the tools offer it.
 
 ## Reading safely
