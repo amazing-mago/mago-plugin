@@ -14,8 +14,8 @@ opening Mago. You need a Mago account.
 
 | Assistant | How |
 | --- | --- |
-| Claude Code | `/plugin marketplace add mago-tech/mago-plugin`, then `/plugin install mago@mago-plugins` |
-| Gemini CLI | `gemini extensions install https://github.com/mago-tech/mago-plugin` |
+| Claude Code | `/plugin marketplace add amazing-mago/mago-plugin`, then `/plugin install mago@mago-plugins` |
+| Gemini CLI | `gemini extensions install https://github.com/amazing-mago/mago-plugin` |
 | Kiro | Powers, **Add Custom Power**, **Import power from GitHub**, then this repository's address |
 | Anything else | Add the server `https://mcp.mago.co/mcp`. Steps for each assistant are at [mcp.mago.co](https://mcp.mago.co) |
 
